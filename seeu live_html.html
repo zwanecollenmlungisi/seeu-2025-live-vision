@@ -12,16 +12,16 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
     <!-- Supabase Client -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    
-    <style>
-        /* ===== CSS Reset & Base ===== */
-        :root {
-            --primary: #FF3366;
-            --primary-dark: #E62E5C;
-            --secondary: #8B5CF6;
-            --accent: #3B82F6;
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen">
+        <div class="loading-logo">
             --success: #10B981;
             --warning: #F59E0B;
             --danger: #EF4444;
@@ -715,20 +715,6 @@
                 width: 45px;
                 height: 45px;
             }
-            
-            .logo-heart {
-                font-size: 5rem;
-            }
-        }
-    </style>
-</head>
-<body>
-    <!-- Loading Screen -->
-    <div id="loadingScreen">
-        <div class="loading-logo">
-            <i class="fas fa-heart"></i>
-        </div>
-        <div class="loading-text">See U</div>
         <div class="loading-progress">
             <div class="loading-progress-bar" id="loadingProgress"></div>
             <div class="loading-bar"></div>
@@ -1232,8 +1218,10 @@
     <!-- Notifications Container -->
     <div id="notificationsContainer"></div>
 
-    <script>
-        // ===== SEE U APP - SINGLE GLOBAL OBJECT =====
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
         const SeeUApp = {
             // ===== SUPABASE CONFIGURATION =====
             supabase: null,
